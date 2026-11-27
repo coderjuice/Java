@@ -41,14 +41,14 @@ public class geometryCalculator {
         double sideCube = Double.parseDouble(JOptionPane.showInputDialog("What is the side length of your cube? "));
         String unitsCube = JOptionPane.showInputDialog("What units of measurement are you using? ");
 
-        String messageCube = String.format("The area is %.2f %s^3", (Math.pow(sideCube, 3)), unitsCube);
+        String messageCube = String.format("The volume is %.2f %s^3", (Math.pow(sideCube, 3)), unitsCube);
         JOptionPane.showMessageDialog(null, messageCube);
 
         //Volume of a sphere
         double sphereRadius = Double.parseDouble(JOptionPane.showInputDialog("What is the radius of your sphere?"));
         String unitsSphere = JOptionPane.showInputDialog("What units of measurement are you using? ");
 
-        String messageSphere = String.format("The volume of the sphere is %.2f %s^3", (Math.PI * (4/3) * Math.pow(sphereRadius, 3)), unitsSphere);
+        String messageSphere = String.format("The volume of the sphere is %.2f %s^3", (Math.PI * (4.0/3.0) * Math.pow(sphereRadius, 3)), unitsSphere);
         JOptionPane.showMessageDialog(null, messageSphere);
     }
 }
